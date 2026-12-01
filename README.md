@@ -19,7 +19,7 @@ Il reprend l'exercice officiel GitHub Skills [« Customize your GitHub Copilot e
 ## Mise en place
 
 ```bash
-git clone https://github.com/jihenboukaddida-web/copilot-personnalisation-demo7.git
+git clone [https://github.com/jihenboukaddida-web/copilot-personnalisation-demo7.git](https://github.com/rafane/copilot-personnalisation-demo7.git)
 cd copilot-personnalisation-demo7
 code .
 ```
